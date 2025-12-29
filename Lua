@@ -1,0 +1,3 @@
+
+KEY = "COFI-KS1-DNQ"
+loadstring(game:HttpGet("https://keyexs.com/cofizin/raw"))()
